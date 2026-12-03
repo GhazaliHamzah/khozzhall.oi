@@ -10,6 +10,11 @@ Online: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/
 
 Executive summary: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/summary/
 
+Both pages are in English and Bahasa Malaysia. Use the EN | BM switch in the header, or open them directly in Malay:
+
+- Presentation in Bahasa Malaysia: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/?lang=ms
+- Executive summary in Bahasa Malaysia: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/summary/?lang=ms
+
 Or open `index.html` in a browser. Each slide slides up over the previous one as you scroll. The arrow keys, the navigation tags and the side dots jump between slides.
 
 ## Contents
