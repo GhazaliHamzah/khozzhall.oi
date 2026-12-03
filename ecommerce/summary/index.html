@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>E-Commerce Executive Summary</title>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an executive brief for decision-makers, read in three minutes or printed
+   IDEA the cover memo bound in front of the proposal folio: same parchment, gold rules and seal
+   PICTURE a 24-week roadmap band (Jan to Jun 2027) with three phases, marketplace selling and four milestones
+   COLOUR parchment ground, warm ink, gold lead; green, blue and red for the three phases and the tagline
+   TYPE Lora titles + system sans body
+   LAYOUT laptop: title and decision card side by side, roadmap full width, figure row; phone: stacked in that order */
+:root{color-scheme:light dark;
+--bg:light-dark(#FAF6EB,#15120C);--bg2:light-dark(#F5EFDC,#1B170F);
+--card:light-dark(#FFFEFB,#211C14);--cardline:light-dark(#F1EBD7,#342C1E);--line:light-dark(#EBE3CE,#3A3123);
+--ink:light-dark(#201B12,#F3ECDC);--ink2:light-dark(#5B5240,#CEC3AB);--ink3:light-dark(#8A8064,#A0957C);
+--gold:light-dark(#A9791E,#D7A743);--goldd:light-dark(#7C5A16,#E6BF6A);--goldsoft:light-dark(#F7EED6,#2E2714);
+--red:light-dark(#A31C2B,#E5808A);--redsoft:light-dark(#FAEBEB,#351B1E);
+--green:light-dark(#0E6E4E,#58C79E);--greensoft:light-dark(#ECF7F0,#15291F);
+--blue:light-dark(#1D4E89,#86B3EA);--bluesoft:light-dark(#EEF3FA,#172438);
+--mygold:light-dark(#B08A1E,#D9B44A);--onacc:light-dark(#FFFFFF,#15120C);--baracc:light-dark(#D9B44A,#7C5A16);
+--hd1:light-dark(#FDFBF4,#201B12);--hd2:light-dark(#F5EFDC,#17130D);
+--bar:light-dark(#201B12,#EFE7D3);--bartext:light-dark(#FAF6EB,#17130D);
+--shadow:0 14px 34px light-dark(rgba(60,46,12,.14),rgba(0,0,0,.5));
+--serif:'Lora',Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;background:radial-gradient(50% 40% at 100% 0%,color-mix(in srgb,var(--gold) 13%,transparent),transparent 70%) no-repeat,radial-gradient(45% 40% at 0% 100%,color-mix(in srgb,var(--blue) 9%,transparent),transparent 70%) no-repeat,var(--bg);background-attachment:fixed}
+a{color:var(--goldd)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;color:var(--ink)}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.3}
+p{margin:0}
+.kick{font:700 13px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--goldd);margin:0 0 8px}
+.muted{color:var(--ink3);font-size:13px;line-height:1.5}
+.nw{white-space:nowrap}
+.t-light{display:block}
+.t-dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .t-light{display:none}:root:not([data-theme=light]) .t-dark{display:block}}
+:root[data-theme=dark] .t-light{display:none}
+:root[data-theme=dark] .t-dark{display:block}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+/* header */
+.top{position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(180deg,var(--hd1),var(--hd2));border-bottom:1px solid var(--line)}
+.top .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .em{height:42px;width:auto}
+.brand .wm{height:18px;width:auto}
+.top .r{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 15px;border-radius:999px;font:600 14px/1.2 var(--sans);text-decoration:none;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);background:var(--card);color:var(--ink)}
+.btn:hover{background:var(--goldsoft)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.prog{height:3px;background:var(--line)}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold) 35%,var(--green) 68%,var(--blue)) 0 0/100vw 100% no-repeat}
+/* hero */
+.hero{padding-block:clamp(18px,2.6vw,30px) 10px}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,36px);align-items:stretch}
+.meta{margin-top:10px;font-size:14px;color:var(--ink3)}
+.lead{margin-top:14px;font-size:17px;color:var(--ink2);max-width:62ch}
+.ask{background:var(--bar);color:var(--bartext);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.ask .k{font:700 13px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--baracc)}
+.ask p{font:500 17.5px/1.5 var(--serif)}
+.ask .sub{font-size:14px;opacity:.85;margin-top:2px}
+.ask ol{margin:0;padding:0;list-style:none;counter-reset:a;display:grid;gap:5px;font-size:15px}
+.ask li{display:grid;grid-template-columns:22px minmax(0,1fr);counter-increment:a;line-height:1.4}
+.ask li::before{content:counter(a);font:600 16px/1.35 var(--serif);color:var(--baracc)}
+.card{background:var(--card);border:1px solid var(--cardline);border-radius:16px;box-shadow:var(--shadow)}
+/* roadmap */
+.road{margin-top:20px;padding:18px clamp(14px,2vw,22px) 16px}
+.road-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.road-h h3{font-size:19px}
+.tl{position:relative;padding-top:24px}
+.tl .mo{position:absolute;top:0;left:calc(var(--x)/24*100%);font-size:13px;color:var(--ink3);padding-left:5px;border-left:1px solid var(--line);height:100%;pointer-events:none}
+.lane{position:relative;height:40px;margin-bottom:8px}
+.lane.thin{height:26px}
+.seg{position:absolute;top:0;bottom:0;left:calc(var(--a)/24*100%);width:calc((var(--b) - var(--a))/24*100%);background:var(--c);color:var(--onacc);border-radius:8px;display:flex;align-items:center;gap:6px;padding:0 10px;font:600 14px/1.15 var(--sans);overflow:hidden;white-space:nowrap}
+.seg b{font:700 15px/1 var(--serif)}
+.seg.str{background:repeating-linear-gradient(135deg,var(--green) 0 7px,color-mix(in srgb,var(--green) 72%,var(--card)) 7px 14px);font-size:13px}
+.lane.ms{height:22px;margin:0}
+.dia{position:absolute;top:2px;left:calc(var(--m)/24*100%);width:18px;height:18px;translate:-50% 0;rotate:45deg;background:var(--red);border:2px solid var(--card);display:grid;place-items:center}
+.dia i{rotate:-45deg;font:700 11px/1 var(--sans);color:var(--onacc);font-style:normal}
+.msl{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 16px}
+.msl li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;font-size:14px;line-height:1.35}
+.msl .d{width:16px;height:16px;rotate:45deg;background:var(--red);margin:3px 0 0 3px;display:grid;place-items:center}
+.msl .d i{rotate:-45deg;font:700 10px/1 var(--sans);color:var(--onacc);font-style:normal}
+.msl b{display:block}
+.msl span{color:var(--ink2)}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin-top:16px}
+.fig{padding:13px 15px;border-radius:14px;background:var(--goldsoft)}
+.fig b{display:block;font:600 clamp(24px,2.6vw,30px)/1.1 var(--serif);color:var(--goldd);white-space:nowrap}
+.fig span{display:block;margin-top:4px;font-size:14px;color:var(--ink2);line-height:1.4}
+/* sections */
+.sec{padding-block:clamp(26px,3.4vw,40px) 0}
+.sec>.wrap{border-top:1px solid var(--line);padding-top:clamp(22px,3vw,32px)}
+.sec h2{max-width:30ch}
+.sec .intro{margin-top:10px;color:var(--ink2);max-width:70ch}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.obj{padding:12px 15px;border-left:3px solid var(--c);background:var(--card);border-radius:0 12px 12px 0;border-top:1px solid var(--cardline);border-right:1px solid var(--cardline);border-bottom:1px solid var(--cardline)}
+.obj p{font-size:15px;color:var(--ink2);margin-top:3px;line-height:1.5}
+.note{margin-top:12px;font-size:15px;color:var(--ink2)}
+/* steps */
+.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;counter-reset:st}
+.steps li{position:relative;padding:11px 12px;border-radius:12px;background:var(--s);counter-increment:st}
+.steps li::before{content:counter(st);display:block;font:600 22px/1 var(--serif);color:var(--c)}
+.steps b{display:block;margin-top:6px;font-size:15px}
+.steps span{display:block;font-size:13.5px;color:var(--ink2);line-height:1.4;margin-top:2px}
+/* tables */
+.scroll{overflow-x:auto;margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+th{font:600 13px/1.3 var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--goldd);text-align:left;padding:8px 10px;border-bottom:2px solid var(--gold);vertical-align:bottom}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:last-child td{border-bottom:0}
+td.k{font-weight:600}
+.pick{background:color-mix(in srgb,var(--goldsoft) 85%,transparent)}
+th.pick{color:var(--goldd)}
+.ph{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:baseline}
+.chip{display:inline-block;font:600 13px/1 var(--sans);padding:5px 9px;border-radius:999px;white-space:nowrap}
+.chip.r{background:var(--redsoft);color:var(--red)}.chip.a{background:var(--goldsoft);color:var(--goldd)}.chip.g{background:var(--greensoft);color:var(--green)}
+/* pillars */
+.pl{padding:15px 16px;border-top:4px solid var(--c)}
+.pl h3{color:var(--c);font-size:22px}
+.pl ul{margin:8px 0 0;padding-left:18px;font-size:15px;color:var(--ink2);line-height:1.5}
+.pl li{margin-top:4px}
+.pl li::marker{color:var(--c)}
+/* decisions */
+.dec{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:dc}
+.dec li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;counter-increment:dc}
+.dec li::before{content:counter(dc);font:500 28px/1 var(--serif);color:var(--gold)}
+.dec b{display:block;font:600 17px/1.3 var(--serif)}
+.dec span{font-size:15px;color:var(--ink2)}
+.chk{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:9px}
+.chk li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:9px;font-size:15px;line-height:1.45}
+.chk li::before{content:"";width:16px;height:16px;border:1.5px solid var(--gold);border-radius:4px;margin-top:3px}
+.open{margin-top:18px;padding:14px 16px;border-radius:12px;border:1px dashed color-mix(in srgb,var(--gold) 70%,transparent);background:var(--goldsoft);font-size:15px}
+.open b{color:var(--goldd)}
+/* footer */
+.src{margin-top:8px;padding-left:18px;font-size:14px;color:var(--ink2);columns:2;column-gap:28px}
+.src li{break-inside:avoid;margin-bottom:4px}
+.foot{margin-top:clamp(28px,4vw,44px);background:var(--bar);color:var(--bartext);padding-block:22px calc(22px + env(safe-area-inset-bottom,0px))}
+.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.foot img{height:70px;width:auto}
+.foot .tg{font:600 24px/1.2 var(--serif)}
+.foot .tg em{font-style:normal;color:var(--baracc)}
+.foot p{font-size:14px;opacity:.85;margin-top:4px}
+/* responsive */
+@media (max-width:900px){.hero-g{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.g3{grid-template-columns:minmax(0,1fr)}.msl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+.top .r .lbl{display:none}.brand .em{height:36px}.brand .wm{height:15px}
+.seg span{display:none}.seg{justify-content:center;padding:0 4px}.seg.str{font-size:0}
+.g2,.msl{grid-template-columns:minmax(0,1fr)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.src{columns:1}
+table{font-size:14px}th,td{padding:7px 6px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tbody tr:last-child{border-bottom:0}.stack td{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--goldd);font-size:13px}}
+@media print{
+:root{color-scheme:light}
+@page{size:A4;margin:12mm}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{zoom:.72}
+body{background:#fff}
+.top{position:static}.prog,.btn{display:none}
+.gut{padding-left:0;padding-right:0}
+.card{box-shadow:none}
+.hero-g{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.steps{grid-template-columns:repeat(6,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.msl{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kick,h2{break-after:avoid}
+h2{break-inside:avoid}
+.road,.fig,.steps li,.obj,.pl,tr,.dec li,.open,.ask,.msl,.chk li{break-inside:avoid}
+.sec{padding-top:10px}.sec>.wrap{padding-top:14px}
+.foot{margin-top:14px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="gut"><div class="wrap">
+  <div class="brand" aria-label="Khoz Zhall">
+   <img class="em t-light" src="../assets/kz-emblem.png" alt="" width="304" height="240"><img class="em t-dark" src="../assets/kz-emblem-white.png" alt="" width="304" height="240">
+   <img class="wm t-light" src="../assets/kz-wordmark.png" alt="Khoz Zhall" width="515" height="72"><img class="wm t-dark" src="../assets/kz-wordmark-white.png" alt="Khoz Zhall" width="515" height="72">
+  </div>
+  <div class="r"><span class="lbl">Executive summary</span><a class="btn" href="../">Full presentation</a></div>
+ </div></div>
+ <div class="prog"><i id="pg"></i></div>
+</header>
+
+<main>
+<section class="hero gut">
+ <div class="wrap">
+  <div class="hero-g">
+   <div>
+    <p class="kick">Executive summary &middot; E-Commerce Platform Proposal</p>
+    <h1>A trusted e&#8209;commerce platform, live in 14&nbsp;weeks and a marketplace by week&nbsp;20</h1>
+    <p class="meta">Khoz Zhall Investment GmbH, Kuala Lumpur &middot; Draft v0.1 for review &middot; 3 December 2026 &middot; Prepared by Ghazali Hamzah</p>
+    <p class="lead">Khoz Zhall Investment GmbH will build its own online store and marketplace for authentic Malaysian village, rainforest and agro products, sold to buyers in Southeast Asia, the Middle East and Europe. Owning the platform keeps the customer data and the margin, and the same platform can later be licensed to other medium-sized businesses.</p>
+   </div>
+   <aside class="ask">
+    <span class="k">Decision requested</span>
+    <p>Approve a three-phase, 24-week build on a code-first platform starting Monday 4&nbsp;January&nbsp;2027, with selling on Shopee and Lazada from week&nbsp;3.</p>
+    <span class="sub">Five decisions are needed before week 1:</span>
+    <ol>
+     <li>Store name: keep ANON or choose the launch name</li>
+     <li>Platform route: code-first (recommended) or a SaaS start</li>
+     <li>Launch range of 20 to 30 products</li>
+     <li>Two payment gateways: one local, one international</li>
+     <li>Start date: Monday 4 January 2027 proposed</li>
+    </ol>
+   </aside>
+  </div>
+
+  <figure class="card road" style="margin:20px 0 0">
+   <div class="road-h"><h3>Roadmap, January to June 2027</h3><span class="muted">24 weeks from Monday 4 January 2027</span></div>
+   <div class="tl" role="img" aria-label="Phase 1 launch store weeks 1 to 14, Phase 2 marketplace weeks 15 to 20, Phase 3 B2B and white label weeks 21 to 24, Shopee and Lazada selling from week 3, four milestones">
+    <span class="mo" style="--x:0">Jan</span><span class="mo" style="--x:4">Feb</span><span class="mo" style="--x:8">Mar</span><span class="mo" style="--x:12.43">Apr</span><span class="mo" style="--x:16.71">May</span><span class="mo" style="--x:21.14">Jun</span>
+    <div class="lane">
+     <span class="seg" style="--a:0;--b:14;--c:var(--green)"><b>1</b><span>Launch store (B2C)</span></span>
+     <span class="seg" style="--a:14;--b:20;--c:var(--blue)"><b>2</b><span>Marketplace and channels</span></span>
+     <span class="seg" style="--a:20;--b:24;--c:var(--goldd)"><b>3</b><span>B2B, white label</span></span>
+    </div>
+    <div class="lane thin"><span class="seg str" style="--a:2;--b:24"><span>Selling on Shopee and Lazada from week 3</span></span></div>
+    <div class="lane ms"><span class="dia" style="--m:5"><i>1</i></span><span class="dia" style="--m:11"><i>2</i></span><span class="dia" style="--m:13.5"><i>3</i></span><span class="dia" style="--m:20"><i>4</i></span></div>
+   </div>
+   <ol class="msl">
+    <li><span class="d"><i>1</i></span><div><b>Design sign-off</b><span>Week 5 &middot; 5 Feb 2027</span></div></li>
+    <li><span class="d"><i>2</i></span><div><b>Feature freeze</b><span>Week 11 &middot; 19 Mar 2027</span></div></li>
+    <li><span class="d"><i>3</i></span><div><b>Soft launch, Malaysia</b><span>Week 14 &middot; from 5 Apr 2027</span></div></li>
+    <li><span class="d"><i>4</i></span><div><b>Marketplace live</b><span>Week 20 &middot; 21 May 2027</span></div></li>
+   </ol>
+  </figure>
+
+  <div class="figs">
+   <div class="fig"><b>RM 147.9 bn</b><span>Malaysian e-commerce in 2025, up 13.4%</span></div>
+   <div class="fig"><b>+9.4%</b><span>Growth forecast for 2026, to RM 161.8 bn</span></div>
+   <div class="fig"><b>14 weeks</b><span>From start to soft launch of our own store</span></div>
+   <div class="fig"><b>RM 0</b><span>Platform fee per sale, against RM 400 a month on Shopify Basic at RM 20,000 of sales</span></div>
+   <div class="fig"><b>+35%</b><span>More orders if checkout abandonment falls from 74% to 65%</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec gut" id="opportunity">
+ <div class="wrap">
+  <p class="kick">Opportunity</p>
+  <h2>Own the sales channel in a fast-growing market</h2>
+  <p class="intro">Malaysian online sales are growing by about a tenth a year. Selling only through Shopee and Lazada means the marketplace owns the customer and sets the fees. Our own platform gives authentic Malaysian goods a storefront buyers can trust and keeps the customer relationship with us.</p>
+  <div class="g2">
+   <div class="obj" style="--c:var(--green)"><h3>Own the channel</h3><p>Our brand, our customer data, our margins. Shopee, Lazada, eBay and Amazon become feeders, not landlords.</p></div>
+   <div class="obj" style="--c:var(--blue)"><h3>Sell across borders</h3><p>Prices in RM, USD and EUR, English and Bahasa Malaysia, and shipping quoted at checkout.</p></div>
+   <div class="obj" style="--c:var(--red)"><h3>Make trust the product</h3><p>Verified sellers, full disclosure on every listing, and payments handled only by licensed gateways.</p></div>
+   <div class="obj" style="--c:var(--goldd)"><h3>Build once, sell many times</h3><p>One master marketplace, rebranded and licensed to medium-sized businesses. B2C first, then B2B.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec gut" id="plan">
+ <div class="wrap">
+  <p class="kick">Plan</p>
+  <h2>Three phases, each usable on its own</h2>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th style="width:22%">Phase</th><th style="width:20%">Timing</th><th>What it delivers</th><th style="width:22%">Result</th></tr></thead>
+    <tbody>
+     <tr><td data-l="Phase" class="k"><span class="ph" style="--c:var(--green)"></span>1. Launch store (B2C)</td><td data-l="Timing">Weeks 1&ndash;14<br><span class="muted">4 Jan &ndash; 9 Apr 2027</span></td><td data-l="Delivers">Storefront in English and Bahasa Malaysia; prices in RM, USD and EUR; FPX, DuitNow, e-wallets and cards; orders, shipping and tracking</td><td data-l="Result">Revenue from our own products</td></tr>
+     <tr><td data-l="Phase" class="k"><span class="ph" style="--c:var(--blue)"></span>2. Marketplace and channels</td><td data-l="Timing">Weeks 15&ndash;20<br><span class="muted">12 Apr &ndash; 21 May 2027</span></td><td data-l="Delivers">Verified seller sign-up and dashboards; commissions and split payments; Shopee, Lazada, eBay and Amazon listing sync; verified reviews</td><td data-l="Result">Other sellers join; one stock count across channels</td></tr>
+     <tr><td data-l="Phase" class="k"><span class="ph" style="--c:var(--goldd)"></span>3. B2B and white label</td><td data-l="Timing">From week 21<br><span class="muted">from 24 May 2027</span></td><td data-l="Delivers">Wholesale price tiers and quotes; credit terms; MyInvois e-invoicing; AI product descriptions; a rebrandable package</td><td data-l="Result">Wholesale income and licensing to client businesses</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="note">Selling on Shopee and Lazada starts in week 3 (18 January 2027), so revenue does not wait for the build. Not in version 1: native mobile apps, in-store point of sale and live-stream selling.</p>
+ </div>
+</section>
+
+<section class="sec gut" id="how">
+ <div class="wrap">
+  <p class="kick">How it works</p>
+  <h2>One engine behind the store, the marketplace and every channel</h2>
+  <ol class="steps">
+   <li style="--c:var(--blue);--s:var(--bluesoft)"><b>Discover</b><span>Storefront, search, Shopee and Lazada</span></li>
+   <li style="--c:var(--blue);--s:var(--bluesoft)"><b>Choose</b><span>Product page, cart, currency, language</span></li>
+   <li style="--c:var(--green);--s:var(--greensoft)"><b>Pay</b><span>Hosted checkout: FPX, DuitNow, cards, e-wallets</span></li>
+   <li style="--c:var(--green);--s:var(--greensoft)"><b>Confirm</b><span>Order record and receipt by email or WhatsApp</span></li>
+   <li style="--c:var(--goldd);--s:var(--goldsoft)"><b>Deliver</b><span>Courier label and live tracking</span></li>
+   <li style="--c:var(--goldd);--s:var(--goldsoft)"><b>Return</b><span>Reviews, loyalty, one-tap re-order</span></li>
+  </ol>
+  <p class="note">Behind the storefront, one commerce engine runs the catalogue, orders, customers, sellers and pricing, and secure connections link it to the payment gateway, couriers, marketplaces, accounting and LHDN&rsquo;s MyInvois. Card details never reach our servers, and one shared stock count stops overselling across channels.</p>
+ </div>
+</section>
+
+<section class="sec gut" id="platform">
+ <div class="wrap">
+  <p class="kick">Recommendation</p>
+  <h2>Build code-first to keep the margin and own the asset</h2>
+  <p class="intro">Build on Medusa v2, an open-source commerce engine, with a Next.js storefront and the open-source Mercur marketplace layer. Of the three options compared, it is the only one we can own, rebrand and resell, and it includes a full multi-vendor marketplace.</p>
+  <div class="scroll">
+   <table>
+    <thead><tr><th>&nbsp;</th><th>Shopify</th><th>EasyStore</th><th class="pick">Code-first (recommended)</th></tr></thead>
+    <tbody>
+     <tr><td class="k">Monthly plan</td><td>US$25 to US$399</td><td>RM 59 to RM 239</td><td class="pick">Free licence; hosting from US$29</td></tr>
+     <tr><td class="k">Extra fee per sale</td><td>0.6% to 2%</td><td>None</td><td class="pick">None</td></tr>
+     <tr><td class="k">Multi-vendor marketplace</td><td>Through apps</td><td>Not a core feature</td><td class="pick">Built in</td></tr>
+     <tr><td class="k">Own and resell the code</td><td>No</td><td>No</td><td class="pick">Yes</td></tr>
+     <tr><td class="k">Time to first sale</td><td>Days</td><td>Days</td><td class="pick">About 14 weeks</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="note">The trade-off is time and skill: about 14 weeks to the first sale on our own site, and developer skills in TypeScript and PostgreSQL. Selling on Shopee and Lazada from week 3 covers the gap. Shopify Payments is not offered in Malaysia, so Shopify&rsquo;s per-sale fee applies on every plan.</p>
+ </div>
+</section>
+
+<section class="sec gut" id="trust">
+ <div class="wrap">
+  <p class="kick">Trust, Secure, Protect</p>
+  <h2>Security and compliance are designed in from day one</h2>
+  <div class="g3">
+   <div class="card pl" style="--c:var(--green)"><h3>Trust</h3><ul><li>Sellers checked against SSM or equivalent registration</li><li>Seller identity shown on every listing</li><li>Reviews only from verified purchases</li></ul></div>
+   <div class="card pl" style="--c:var(--blue)"><h3>Secure</h3><ul><li>HTTPS everywhere with TLS 1.3</li><li>Gateway-hosted payment page and 3-D Secure</li><li>Two-factor login and role-based access</li></ul></div>
+   <div class="card pl" style="--c:var(--red)"><h3>Protect</h3><ul><li>PDPA-aligned consent; collect the minimum</li><li>Daily encrypted backups</li><li>Seller payouts held until delivery</li></ul></div>
+  </div>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th style="width:28%">Rule</th><th>How the platform complies</th><th style="width:17%">In force</th></tr></thead>
+    <tbody>
+     <tr><td data-l="Rule" class="k">PDPA 2010, amended 2024</td><td data-l="Complies">Privacy by design, breach notice to the Commissioner within 72 hours, data download in every account</td><td data-l="In force" class="nw">1 Jun 2025</td></tr>
+     <tr><td data-l="Rule" class="k">E-commerce consumer rules (2024)</td><td data-l="Complies">Seller identity on listings, order receipts, seller vetting and a complaints channel</td><td data-l="In force" class="nw">25 Dec 2024</td></tr>
+     <tr><td data-l="Rule" class="k">PCI DSS v4.0.1</td><td data-l="Complies">Hosted payment page, so card data never reaches our servers</td><td data-l="In force" class="nw">31 Mar 2025</td></tr>
+     <tr><td data-l="Rule" class="k">LHDN e-Invoice</td><td data-l="Complies">Ready for MyInvois; required above RM 3 million in annual sales</td><td data-l="In force" class="nw">1 Sep 2026</td></tr>
+     <tr><td data-l="Rule" class="k">Product rules</td><td data-l="Complies">Halal certificates, CITES and timber permits on file before a product is listed</td><td data-l="In force">Per product</td></tr>
+     <tr><td data-l="Rule" class="k">EU and UK buyers</td><td data-l="Complies">GDPR consent and the EU 14-day returns window</td><td data-l="In force">On EU and UK sales</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="muted" style="margin-top:8px">Planning summary, not legal advice. To be confirmed with a Malaysian lawyer before launch.</p>
+ </div>
+</section>
+
+<section class="sec gut" id="payments">
+ <div class="wrap">
+  <p class="kick">Payments and fulfilment</p>
+  <h2>Local payment methods at home, one global gateway abroad</h2>
+  <div class="g2">
+   <div class="obj" style="--c:var(--green)"><h3>Payments</h3><p>One licensed Malaysian gateway for FPX, DuitNow QR, e-wallets and cards, plus Stripe or Airwallex for buyers paying in USD and EUR. On a RM 100 order, fees run from RM 1.20 (FPX, DuitNow QR) to RM 2.50 (local card) at October 2026 entry rates.</p></div>
+   <div class="obj" style="--c:var(--goldd)"><h3>Fulfilment</h3><p>Three stages: ship from Kuala Lumpur with Pos Malaysia and private couriers; then sellers ship their own with labels from their dashboard; then express partners for the Gulf and Europe, with duties shown before payment.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec gut" id="measures">
+ <div class="wrap">
+  <p class="kick">Success measures</p>
+  <h2>A smoother checkout is worth about a third more orders</h2>
+  <p class="intro">Of every 1,000 visitors to a Malaysian online store, about 92 add to cart and 24 complete the order. Cutting checkout abandonment from 74% to 65% lifts that to 32 orders.</p>
+  <div class="scroll">
+   <table>
+    <thead><tr><th>Measure</th><th>90 days after launch</th><th>12 months</th></tr></thead>
+    <tbody>
+     <tr><td class="k">Conversion rate</td><td class="nw">1.5&ndash;2.0%</td><td class="nw">2.5&ndash;3.0%</td></tr>
+     <tr><td class="k">Checkout abandonment</td><td class="nw">under 72%</td><td class="nw">under 65%</td></tr>
+     <tr><td class="k">Mobile page load</td><td class="nw">under 2.5 s</td><td class="nw">under 2.0 s</td></tr>
+     <tr><td class="k">Uptime</td><td>99.5%</td><td>99.9%</td></tr>
+     <tr><td class="k">Repeat-purchase rate</td><td>10%</td><td>25%</td></tr>
+     <tr><td class="k">Average order value</td><td>Baseline set</td><td>+15%</td></tr>
+     <tr><td class="k">Verified sellers</td><td>&ndash;</td><td>25 or more</td></tr>
+     <tr><td class="k">Critical security incidents</td><td>0</td><td>0</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="sec gut" id="risks">
+ <div class="wrap">
+  <p class="kick">Risks</p>
+  <h2>The biggest risk is traffic at launch, not the technology</h2>
+  <div class="scroll">
+   <table class="stack">
+    <thead><tr><th style="width:27%">Risk</th><th style="width:16%">Rating</th><th>Response</th></tr></thead>
+    <tbody>
+     <tr><td data-l="Risk" class="k">Too little traffic at launch</td><td data-l="Rating"><span class="chip r">High / High</span></td><td data-l="Response">Seed through Shopee, Lazada and eBay; origin-story content and SEO; a WhatsApp buyer community</td></tr>
+     <tr><td data-l="Risk" class="k">Build runs over time</td><td data-l="Rating"><span class="chip r">High / Med</span></td><td data-l="Response">Phase gates, feature freeze at week 11, reuse of open-source modules</td></tr>
+     <tr><td data-l="Risk" class="k">Product or export non-compliance</td><td data-l="Rating"><span class="chip r">Med / High</span></td><td data-l="Response">Halal, CITES and timber checks, with permits on file before listing</td></tr>
+     <tr><td data-l="Risk" class="k">Depends on one person</td><td data-l="Rating"><span class="chip r">Med / High</span></td><td data-l="Response">Runbooks, managed hosting and a retained freelance developer</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="note">Three further risks, payment fraud, shipping cost and data breach, are rated medium or low and are covered by 3-D Secure, landed-cost pricing and the security controls above. Rating is likelihood / impact.</p>
+ </div>
+</section>
+
+<section class="sec gut" id="decisions">
+ <div class="wrap">
+  <p class="kick">Decisions and next steps</p>
+  <h2>Five decisions to move from draft to build</h2>
+  <div class="g2" style="gap:24px;align-items:start">
+   <ol class="dec">
+    <li><div><b>Name the store</b><span>Keep ANON or choose the launch name, so the domain and SSM filing match.</span></div></li>
+    <li><div><b>Confirm the platform route</b><span>Code-first on Medusa v2 (recommended), or a SaaS start with a later move.</span></div></li>
+    <li><div><b>Pick the launch range</b><span>Twenty to thirty products, such as honey, pepper, Bario rice and rattan crafts.</span></div></li>
+    <li><div><b>Choose two gateways</b><span>One local for FPX, DuitNow and e-wallets; one international for USD and EUR.</span></div></li>
+    <li><div><b>Fix the start date</b><span>Week 1 proposed for Monday 4 January 2027.</span></div></li>
+   </ol>
+   <div class="card" style="padding:16px 18px">
+    <h3>First 30 days</h3>
+    <ul class="chk">
+     <li>Register the operating company with SSM</li>
+     <li>Secure the domain and a business email address</li>
+     <li>Apply to both payment gateways early</li>
+     <li>Check product eligibility: halal, CITES, timber</li>
+     <li>Photograph and describe the first 20 products in English and Bahasa Malaysia</li>
+     <li>Open shops on Shopee and Lazada to start collecting reviews</li>
+     <li>Set up the code repository and a private test site</li>
+    </ul>
+   </div>
+  </div>
+  <p class="open"><b>Not yet in this draft:</b> the budget and the team plan, covering development, hosting, gateway set-up and marketing costs and who builds what. Both will be added in version 0.2.</p>
+ </div>
+</section>
+
+<section class="sec gut" id="sources">
+ <div class="wrap">
+  <p class="kick">Sources</p>
+  <ol class="src">
+   <li><a href="https://www.globaldata.com/media/banking/malaysia-ecommerce-market-to-register-9-4-growth-in-2026-forecasts-globaldata/">GlobalData: Malaysia e-commerce forecast 2026</a></li>
+   <li><a href="https://www.kenresearch.com/malaysia-e-commerce-market">Ken Research: Malaysia E-Commerce Market</a></li>
+   <li><a href="https://ecdb.com/resources/sample-data/market/my/all">ECDB: Malaysia e-commerce KPIs</a></li>
+   <li><a href="https://baymard.com/lists/cart-abandonment-rate">Baymard Institute: cart abandonment</a></li>
+   <li><a href="https://www.worldfirst.com/my/blog/e-commerce-online-sellers/shopify-malaysia/">WorldFirst: Shopify in Malaysia</a></li>
+   <li><a href="https://storestarter.pages.dev/best-ecommerce-platform/easystore-vs-shopify/">Store Starter: EasyStore vs Shopify</a></li>
+   <li><a href="https://github.com/mercurjs/mercur">Mercur marketplace on GitHub</a></li>
+   <li><a href="https://privacymatters.dlapiper.com/2025/03/malaysia-guidelines-issued-on-data-breach-notification-and-data-protection-officer-appointment/">DLA Piper: PDPA breach notification and DPO</a></li>
+   <li><a href="https://repositori.kpdn.gov.my/bitstream/123456789/5299/1/PERATURAN%20URUSNIAGA%20PERDAGANGAN%20DALAM%20ELEKTRONIK%202024.pdf">KPDN: Electronic Trade Transaction Regulations 2024</a></li>
+   <li><a href="https://blog.pcisecuritystandards.org/coffee-with-the-council-podcast-guidance-for-pci-dss-e-commerce-requirements-effective-after-31-march-2025">PCI SSC: e-commerce requirements from 31 March 2025</a></li>
+   <li><a href="https://www.bernama.com/tv/news.php?id=2601057">Bernama: e-Invoice threshold raised to RM 3 million</a></li>
+   <li><a href="https://hitpayapp.com/sg/blog/billplz-vs-curlec-vs-fiuu">HitPay: Billplz, Curlec and Fiuu fees</a></li>
+  </ol>
+ </div>
+</section>
+</main>
+
+<footer class="foot gut">
+ <div class="wrap">
+  <div style="display:flex;align-items:center;gap:18px">
+   <span><img class="t-light" src="../assets/kz-logo-white.png" alt="Khoz Zhall logo" width="720" height="697"><img class="t-dark" src="../assets/kz-logo.png" alt="Khoz Zhall logo" width="720" height="697"></span>
+   <div><div class="tg">Trust. <em>Secure.</em> Protect.</div><p>Khoz Zhall Investment GmbH, Kuala Lumpur &middot; ghazalihamzah@icloud.com</p></div>
+  </div>
+  <p>Executive summary of the E-Commerce Platform Proposal, draft v0.1</p>
+ </div>
+</footer>
+
+<script>
+{
+const pg=document.getElementById('pg');
+const upd=()=>{const h=document.documentElement.scrollHeight-innerHeight;pg.style.width=(h>0?Math.min(100,scrollY/h*100):100)+'%'};
+addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+}
+</script>
+
+</body>
+</html>

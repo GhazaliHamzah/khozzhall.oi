@@ -8,6 +8,8 @@ Status: draft v0.1, December 2026. For internal review.
 
 Online: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/
 
+Executive summary: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/summary/
+
 Or open `index.html` in a browser. Each slide slides up over the previous one as you scroll. The arrow keys, the navigation tags and the side dots jump between slides.
 
 ## Contents
@@ -15,6 +17,7 @@ Or open `index.html` in a browser. Each slide slides up over the previous one as
 | Path | What it is |
 |---|---|
 | `index.html` | The presentation (12 slides) |
+| `summary/index.html` | Executive summary of the proposal (prints on 4 A4 pages) |
 | `assets/kz-logo.png`, `assets/kz-logo-white.png` | Full Khoz Zhall logo, purple and white |
 | `assets/kz-emblem.png`, `assets/kz-emblem-white.png` | Shield emblem, used in the header and the animated seal |
 | `assets/kz-wordmark.png`, `assets/kz-wordmark-white.png` | "Khoz Zhall" wordmark, used in the header |
