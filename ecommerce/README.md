@@ -15,6 +15,10 @@ Both pages are in English and Bahasa Malaysia. Use the EN | BM switch in the hea
 - Presentation in Bahasa Malaysia: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/?lang=ms
 - Executive summary in Bahasa Malaysia: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/summary/?lang=ms
 
+Dealing process (eight steps from the first call to a signed contract, English and Bahasa Malaysia): https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/dealing-process/
+
+Dealing process in Bahasa Malaysia: https://ghazalihamzah.github.io/khozzhall.oi/ecommerce/dealing-process/?lang=ms
+
 Or open `index.html` in a browser. Each slide slides up over the previous one as you scroll. The arrow keys, the navigation tags and the side dots jump between slides.
 
 ## Contents
@@ -23,6 +27,7 @@ Or open `index.html` in a browser. Each slide slides up over the previous one as
 |---|---|
 | `index.html` | The presentation (12 slides) |
 | `summary/index.html` | Executive summary of the proposal (prints on 4 A4 pages) |
+| `dealing-process/index.html` | Dealing Process diagram: eight steps with a step-by-step table, ENG and BM switch (`kz-shield.png` is its logo) |
 | `assets/kz-logo.png`, `assets/kz-logo-white.png` | Full Khoz Zhall logo, purple and white |
 | `assets/kz-emblem.png`, `assets/kz-emblem-white.png` | Shield emblem, used in the header and the animated seal |
 | `assets/kz-wordmark.png`, `assets/kz-wordmark-white.png` | "Khoz Zhall" wordmark, used in the header |
